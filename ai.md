@@ -43,11 +43,11 @@ Our position is unchanged in substance. In practical terms we call to **pace the
 
 **We're raising a superintelligent child. We only get one shot.**
 
-![We're raising a superintelligent child. We only get one shot.](https://www.youtube.com/watch?v=YfN6OCfG8Ss)
+![We're raising a superintelligent child. We only get one shot.](https://www.youtube.com/shorts/YfN6OCfG8Ss)
 
 **The end of human mathematics. Everything else is next.**
 
-![The end of human mathematics. Everything else is next.](https://www.youtube.com/watch?v=rOWKmYk4_eQ)
+![The end of human mathematics. Everything else is next.](https://www.youtube.com/shorts/rOWKmYk4_eQ)
 
 More on the [Seeds of Renaissance YouTube channel](https://www.youtube.com/@SeedsOfRenaissance).
 
