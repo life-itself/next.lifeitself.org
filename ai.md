@@ -3,12 +3,13 @@ title: Position on AI and AI Research
 description: "Life Itself's position on AI: halt the development of ever more powerful AI until there has been widespread reflection and collective decision on a wise course."
 image: /assets/images/hiroshima-atomic-cloud-1945.jpg
 showToc: false
+hero:
+  title: The only wise approach is to halt development of more powerful AI immediately
+  description: "Life Itself position statement · 13 April 2023"
+  image: ""
 ---
 
-<section class="not-prose mx-auto max-w-2xl py-8 md:py-12">
-  <p class="text-center text-xs font-semibold uppercase tracking-[0.25em] opacity-60">Life Itself · Position statement · 13 April 2023</p>
-  <h2 class="mt-6 text-center font-restora text-4xl font-semibold leading-tight md:text-5xl">The only wise approach is to halt development of more powerful AI immediately</h2>
-  <div class="mx-auto my-12 h-px w-20 bg-current opacity-30"></div>
+<section class="not-prose mx-auto max-w-2xl pb-12 md:pb-16">
   <p class="text-center font-restora text-2xl leading-snug md:text-3xl">We call for an immediate, indefinite moratorium on continued advance in AI development because of the clear and present dangers of developing ever more powerful AI.</p>
   <div class="mx-auto my-12 h-px w-20 bg-current opacity-30"></div>
   <ol class="space-y-6">
@@ -50,7 +51,7 @@ More on the [Seeds of Renaissance YouTube channel](https://www.youtube.com/@Seed
 
 ## Go deeper
 
-<div class="not-prose my-8 grid gap-6 md:grid-cols-3">
+<div class="not-prose my-8 grid gap-6 md:grid-cols-2">
   <a href="https://wisdomandai.org/" class="block rounded-lg border border-neutral-300 p-6 no-underline hover:border-primary">
     <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">The paper · 2026</p>
     <h3 class="mt-2 font-restora text-2xl font-semibold">Wisdom and AI</h3>
@@ -61,6 +62,8 @@ More on the [Seeds of Renaissance YouTube channel](https://www.youtube.com/@Seed
     <h3 class="mt-2 font-restora text-2xl font-semibold">Way Into AI</h3>
     <p class="mt-3 leading-relaxed text-neutral-600">What mattered in AI this week, and what to do about it. A free weekly email by Rufus Pollock: the few developments that matter, why, and one thing worth trying.</p>
   </a>
+</div>
+<div class="not-prose my-8">
   <a href="https://incendiaries.substack.com/" class="block rounded-lg border border-neutral-300 p-6 no-underline hover:border-primary">
     <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">The novel</p>
     <h3 class="mt-2 font-restora text-2xl font-semibold">The Incendiaries</h3>
