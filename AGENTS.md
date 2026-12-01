@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Git
+
+Work directly on `main`. Commit and push to `main` when done (Rufus, 2026-12-01); no branches or PRs needed for routine site changes.
+
 This site is built in markdown and html and published with Flowershow https://flowershow.app.
 
 File have frontmatter. HTML can either be mixed into markdown or we can have a markdown file that just has HTML. In either case the good part is that Flowershow will provide navbar and footer and other features automatically.
