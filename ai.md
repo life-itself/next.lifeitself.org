@@ -1,12 +1,8 @@
 ---
-title: Position on AI and AI Research
-description: "Life Itself's position on AI: halt the development of ever more powerful AI until there has been widespread reflection and collective decision on a wise course."
+title: The only wise approach is to halt development of more powerful AI immediately
+description: "Life Itself position statement on AI · 13 April 2023"
 image: /assets/images/hiroshima-atomic-cloud-1945.jpg
 showToc: false
-hero:
-  title: The only wise approach is to halt development of more powerful AI immediately
-  description: "Life Itself position statement · 13 April 2023"
-  image: ""
 ---
 
 <section class="not-prose mx-auto max-w-2xl pb-12 md:pb-16">
