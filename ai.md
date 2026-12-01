@@ -1,6 +1,8 @@
 ---
 title: Position on AI and AI Research
 description: Life Itself's position on AI: halt the development of ever more powerful AI until there has been widespread reflection and collective decision on a wise course.
+# Atomic cloud over Hiroshima, 6 August 1945. Photo: George R. Caron, US Army Air Forces. Public domain (via Wikimedia Commons).
+image: /assets/images/hiroshima-atomic-cloud-1945.jpg
 ---
 
 **Created: 13th April 2023** · Updated: 1st December 2026
@@ -28,6 +30,7 @@ Our position is unchanged in substance. In practical terms we call to **pace the
 
 - **[Pause Giant AI Experiments](https://futureoflife.org/open-letter/pause-giant-ai-experiments)** (Future of Life Institute, March 2023): the original call for a pause on training systems more powerful than GPT-4. A good start, though much weaker than our position: it asked for an initial six-month moratorium, where we call for an indefinite one.
 - **[Statement on Superintelligence](https://superintelligence-statement.org)** (October 2025): a call to prohibit the development of superintelligence until there is broad scientific consensus that it can be done safely and controllably, and strong public buy-in.
+- **[The MisAnthropic Statement](https://misanthropicstatement.com)** (Center for AI Safety, November 2026): that Anthropic, while presenting itself as a safety company, is racing to build recursively self-improving AI, and that its bid for power in the name of the greater good should be rejected.
 
 ## Watch
 
