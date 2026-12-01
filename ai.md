@@ -1,24 +1,31 @@
 ---
 title: Position on AI and AI Research
-description: Life Itself's position on AI: halt the development of ever more powerful AI until there has been widespread reflection and collective decision on a wise course.
-# Atomic cloud over Hiroshima, 6 August 1945. Photo: George R. Caron, US Army Air Forces. Public domain (via Wikimedia Commons).
+description: "Life Itself's position on AI: halt the development of ever more powerful AI until there has been widespread reflection and collective decision on a wise course."
 image: /assets/images/hiroshima-atomic-cloud-1945.jpg
+showToc: false
+hero:
+  title: The only wise approach is to halt development of more powerful AI immediately
+  description: "Life Itself position statement · 13 April 2023"
+  image: /assets/images/hiroshima-atomic-cloud-1945.jpg
+  imagelayout: full
+  overlay: dark
 ---
 
-**Created: 13th April 2023** · Updated: 1st December 2026
+<section class="not-prose mx-auto max-w-2xl py-12 md:py-16">
+  <p class="text-center font-restora text-2xl leading-snug md:text-3xl">We call for an immediate, indefinite moratorium on continued advance in AI development because of the clear and present dangers of developing ever more powerful AI.</p>
+  <div class="mx-auto my-12 h-px w-20 bg-current opacity-30"></div>
+  <ol class="space-y-6">
+    <li class="flex gap-6"><span class="w-6 shrink-0 text-right font-restora text-2xl leading-none opacity-60">1</span><span class="text-lg leading-relaxed">AI does not need to involve "self-consciousness" to be an existential risk</span></li>
+    <li class="flex gap-6"><span class="w-6 shrink-0 text-right font-restora text-2xl leading-none opacity-60">2</span><span class="text-lg leading-relaxed">Even a super-intelligent machine with poor parameters, or errors could be a problem</span></li>
+    <li class="flex gap-6"><span class="w-6 shrink-0 text-right font-restora text-2xl leading-none opacity-60">3</span><span class="text-lg leading-relaxed">Wise course is clearly restriction: to go slow until the multitude of risks and unknowns are clarified</span></li>
+    <li class="flex gap-6"><span class="w-6 shrink-0 text-right font-restora text-2xl leading-none opacity-60">4</span><span class="text-lg leading-relaxed">Obvious collective action problems for private sector actors motivated by the profit motive</span></li>
+  </ol>
+  <div class="mx-auto my-12 h-px w-20 bg-current opacity-30"></div>
+  <p class="text-center font-restora text-xl italic leading-relaxed md:text-2xl">Such a halt should happen until such time as there has been widespread reflection and collective decision making to determine a wise course of advance.</p>
+  <p class="mt-12 text-center text-xs font-semibold uppercase tracking-[0.25em] opacity-60">Life Itself · 13 April 2023</p>
+</section>
 
-<div class="not-prose my-12 border-y-2 border-primary py-10">
-  <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Life Itself · Position statement</p>
-  <h2 class="mt-4 font-restora text-3xl font-semibold leading-tight md:text-4xl">The only wise approach is to halt development of more powerful AI immediately</h2>
-  <p class="mt-6 text-lg leading-relaxed md:text-xl">We call for an immediate, indefinite moratorium on continued advance in AI development because of the clear and present dangers of developing ever more powerful AI.</p>
-  <ul class="mt-6 space-y-3 border-l-2 border-primary/40 pl-6 text-base leading-relaxed">
-    <li>AI does not need to involve "self-consciousness" to be an existential risk</li>
-    <li>Even a super-intelligent machine with poor parameters, or errors could be a problem</li>
-    <li>Wise course is clearly restriction: to go slow until the multitude of risks and unknowns are clarified</li>
-    <li>Obvious collective action problems for private sector actors motivated by the profit motive</li>
-  </ul>
-  <p class="mt-6 text-lg leading-relaxed">Such a halt should happen until such time as there has been widespread reflection and collective decision making to determine a wise course of advance.</p>
-</div>
+---
 
 ## Where we stand now
 
@@ -80,3 +87,5 @@ This position began as an open [discussion in April 2023](https://github.com/org
 **Collective action has worked before.** Resignation ("someone else will build it anyway") is self-fulfilling. Yet humanity has restrained bioweapons and nuclear proliferation, and frontier AI needs large, highly visible resources of compute and expertise.
 
 Read and join the [full discussion on GitHub](https://github.com/orgs/life-itself/discussions/403).
+
+<p class="mt-16 text-sm opacity-60">Header photo: atomic cloud over Hiroshima, 6 August 1945, by George R. Caron, US Army Air Forces. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg">Wikimedia Commons</a>.</p>
